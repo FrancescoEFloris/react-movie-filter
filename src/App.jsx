@@ -24,6 +24,7 @@ function App() {
 
   return <div>
     <select value={genereSelezionato} onChange={handlerFiltroFilm}>
+      <option value="" disabled>Tutti</option>
       <option value="Fantascienza">Fantascienza</option>
       <option value="Thriller">Thriller</option>
       <option value="Romantico">Romantico</option>
